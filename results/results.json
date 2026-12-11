@@ -1,0 +1,14 @@
+{
+  "C_max": 64,
+  "horizon_min": 60,
+  "skip_reuse": 0.0,
+  "skip_worst_min": 57.2,
+  "skip_done": 120,
+  "skip_wait_long_min": 2.81,
+  "skip_wait_short_min": 0.44,
+  "fcfs_reuse": 0.0,
+  "fcfs_worst_min": 49.1,
+  "fcfs_done": 114,
+  "fcfs_wait_long_min": 1.66,
+  "fcfs_wait_short_min": 1.02
+}
